@@ -1,3 +1,5 @@
+> **С 28.11.2026 вики живёт на сайте** (nationrise.space/wiki, зеркало nationrise.ru/wiki). Этот адрес переадресует туда; текст правят в NationRise-Wiki.
+
 # NationRise — вики, зеркало на .ru
 
 Копия вики, размещённая на **GitHub Pages** и привязанная к домену
